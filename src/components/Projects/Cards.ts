@@ -33,5 +33,13 @@ export const projetos: Projeto[] = [
     github: "https://github.com/zlLuaN-Sl/Tip-Calculator",
     url: 'https://tip-calculator-six-rho.vercel.app/'
     },
+    {
+    title: "Dashboard Administrativo",
+    description: "Dashboard administrativo desenvolvido para gerenciamento e visualização de dados. Possui controle de clientes, gráficos interativos e configurações de conta.",
+    image: "/assets/img/project04.png",
+    technologies: ["React", "TypeScript", "Tailwind CSS", "Recharts", "Lucide React"],
+    github: "https://github.com/zlLuaN-Sl/dashboard",
+    url: 'https://dashboard-seven-phi-47.vercel.app/'
+    },
 
 ] 
